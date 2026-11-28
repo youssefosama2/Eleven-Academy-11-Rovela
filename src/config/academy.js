@@ -1,1 +1,1 @@
-export const ACADEMY_ID = "7932b783-3c8e-435d-884a-1d4b7d15da11";
+export const ACADEMY_ID = "12996483-07af-477f-83e9-e339c77b1097";
