@@ -584,38 +584,50 @@ html[dir="ltr"] .hero-register-btn:hover .hero-btn-arrow {
   overflow: hidden;
 }
 /* ============================== Date Input ============================== */
-.swal-player-form input[type="date"] {
+/* ============================== Date Input ============================== */
+
+.swal-player-form .swal-grid input[type="date"] {
+  display: block;
   width: 100%;
+  min-width: 0;
+  min-height: 44px;
   box-sizing: border-box;
-  padding: 10px 15px;
+
+  padding: 10px 12px;
+
   border: 1px solid var(--border-color);
   border-radius: 10px;
-  background: var(--bg-input);
+
+  background-color: var(--bg-input);
   color: var(--text-main);
+
   font-family: inherit;
-  font-size: 13px;
+  font-size: 14px;
+
+  /* Preserve native date input rendering */
+  direction: ltr !important;
+  text-align: left !important;
+
+  appearance: auto;
+  -webkit-appearance: auto;
+
   cursor: pointer;
 }
-.swal-player-form:dir(rtl) input[type="date"] {
-  direction: rtl;
-  text-align: right;
-}
-.swal-player-form:dir(ltr) input[type="date"] {
-  direction: ltr;
-  text-align: left;
-}
+
+/* Calendar icon */
 .swal-player-form input[type="date"]::-webkit-calendar-picker-indicator {
+  display: block;
+  opacity: 1;
   cursor: pointer;
-  opacity: .75;
+  min-width: 20px;
+  min-height: 20px;
 }
-.swal-player-form:dir(rtl) input[type="date"]::-webkit-calendar-picker-indicator {
-  margin-right: auto;
-  margin-left: 0;
+
+/* Date text */
+.swal-player-form input[type="date"]::-webkit-datetime-edit {
+  padding: 0;
 }
-.swal-player-form:dir(ltr) input[type="date"]::-webkit-calendar-picker-indicator {
-  margin-right: 0;
-  margin-left: auto;
-}
+
 .swal-player-form input[type="date"]:focus {
   border-color: var(--primary);
   outline: none;
