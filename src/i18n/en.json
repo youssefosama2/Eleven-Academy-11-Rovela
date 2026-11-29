@@ -1,56 +1,56 @@
 {
   "navbar": {
-    "brand": "Golden Football Academy",
+    "brand": "Eleven Academy 11",
     "about": "About Us",
-    "pricing": "Membership",
-    "stars": "Golden Stars",
-    "programs": "Training Groups",
-    "join": "Join the Golden Family"
+    "pricing": "Memberships",
+    "stars": "Our Stars",
+    "programs": "Training Programs",
+    "join": "Join Eleven"
   },
   "hero": {
-    "badge": "Golden Football Academy | Inside El Tayaran Club, New Cairo",
-    "title": "Your Child's Journey to Football Starts Here",
-    "desc": "From the first touch to the first goal, we help your child learn football skills, build confidence, and experience the spirit of teamwork. Specialized football training for children aged 3 to 12.",
-    "join": "Book Your Free Trial Session",
+    "badge": "Eleven Academy 11 | Football Academy in Alexandria",
+    "title": "Developing Skills. Building Future Players.",
+    "desc": "At Eleven Academy 11, we focus on developing young football players aged 5 to 15 through a training program that combines technical skills, physical fitness, and football intelligence. We consider each player's age group and skill level, working to enhance their abilities and build a strong sporting character based on self-confidence, discipline, and teamwork.",
+    "join": "Start Your Development Journey with Eleven",
     "whatsapp": "Contact Us on WhatsApp",
     "players": "Players",
     "coaches": "Coaches",
     "championships": "Championships",
-    "plan": "Ask About Membership",
+    "plan": "Explore Training Plans and Memberships",
     "registration": {
-      "title": "Register Your Child at Golden Academy",
+      "title": "Player Registration Request",
       "image": "Player Photo",
-      "imageHint": "Click to upload the player's photo",
-      "imageRequired": "Please upload the player's photo",
+      "imageHint": "Click here to upload the player's photo",
+      "imageRequired": "Please upload the player's photo.",
       "playerName": "Player Name",
       "birthDate": "Date of Birth",
-      "position": "Position",
+      "position": "Player Position",
       "selectPosition": "Select Player Position",
-      "branch": "Branch",
-      "selectBranch": "Select Branch",
-      "phone": "Parent's Phone Number",
-      "medicalNotes": "Any medical conditions? (Optional)",
-      "declarationTitle": "Parent Declaration",
-      "declaration": "The parent confirms that the player is medically fit and has no health conditions that prevent participation in sports activities. If any medical condition exists, it has been disclosed in the medical notes above.",
+      "branch": "Training Location",
+      "selectBranch": "Select Training Location",
+      "phone": "Parent's Mobile Number",
+      "medicalNotes": "Any Medical Notes? (Optional)",
+      "declarationTitle": "Parent/Guardian Declaration",
+      "declaration": "I, as the player's parent or guardian, confirm that I have disclosed any medical information that may affect the player's participation in sports activities, and I take responsibility for the accuracy and validity of the information provided.",
       "submit": "Submit Registration Request",
       "cancel": "Cancel",
-      "loading": "Submitting registration request...",
-      "success": "Your Request Has Been Submitted Successfully",
-      "successMessage": "Thank you for choosing Golden Academy. We will contact you soon to confirm the details.",
-      "error": "An Error Occurred",
-      "failed": "Unable to submit the registration request",
-      "noBranches": "No Available Branches",
-      "noBranchesMessage": "Registration is currently unavailable.",
-      "completeFields": "Please complete all required fields",
-      "invalidDate": "Invalid date of birth",
-      "invalidAge": "The player's age must be between 4 and 20 years",
-      "invalidBranch": "The selected branch is unavailable",
-      "invalidPhone": "Please enter a valid phone number",
-      "invalidImage": "Please select a valid image file.",
-      "largeImage": "Image is too large. Maximum size is 10 MB.",
+      "loading": "Submitting your request...",
+      "success": "Your Request Has Been Submitted Successfully!",
+      "successMessage": "Thank you for your interest in Eleven Academy 11. Our team will contact you soon to guide you through the registration process and provide you with all the details.",
+      "error": "Something Went Wrong",
+      "failed": "We couldn't submit your registration request. Please try again.",
+      "noBranches": "No Training Locations Currently Available",
+      "noBranchesMessage": "Please contact us directly for more information about joining.",
+      "completeFields": "Please complete all required fields first.",
+      "invalidDate": "Invalid date of birth.",
+      "invalidAge": "Please check the player's date of birth.",
+      "invalidBranch": "The selected training location is unavailable.",
+      "invalidPhone": "Please enter a valid mobile number.",
+      "invalidImage": "Please select a valid image.",
+      "largeImage": "The image file is too large. The maximum allowed size is 10 MB.",
       "imageError": "Image Error",
-      "imageProcessingError": "Unable to process the image.",
-      "imageUrlError": "Unable to retrieve the player's image URL.",
+      "imageProcessingError": "Something went wrong while processing the image.",
+      "imageUrlError": "We couldn't retrieve the player's photo URL.",
       "positions": {
         "goalkeeper": "Goalkeeper (GK)",
         "centerBack": "Center Back (CB)",
@@ -66,234 +66,234 @@
       }
     },
     "search": {
-      "title": "Track a Golden Player's Report",
-      "placeholder": "Enter Player Code",
-      "enterCode": "Enter Player Code",
-      "notFound": "Player Not Found",
-      "checkCode": "Please check the player code and try again",
-      "error": "Error",
-      "failed": "Unable to access the player report at the moment",
-      "description": "Enter the player code to track their performance and progress"
+      "title": "Track Your Player's Progress with Eleven",
+      "placeholder": "Enter the player's code here",
+      "enterCode": "Please enter the player's code.",
+      "notFound": "No Player Found with This Code",
+      "checkCode": "Please check the player's code and try again.",
+      "error": "An Error Occurred",
+      "failed": "We can't open the player's report right now. Please try again later.",
+      "description": "Every player has a unique development journey. Track their evaluations and follow their progress every step of the way."
     },
     "highlights": {
-      "training": "Specialized Training for Your Child's Age",
-      "followUp": "Individual Player Progress Tracking",
-      "registration": "Training Groups Based on Age and Skill Level"
+      "training": "A Training Program Focused on Technical and Physical Development",
+      "followUp": "Regular Evaluations and Individual Performance Tracking",
+      "registration": "Structured Training Focused on Skills, Fitness, and Character Building"
     },
-    "imageCaption": "One Team. One Big Dream."
+    "imageCaption": "Developing Skills... Building Team Spirit 💙"
   },
   "about": {
-    "eyebrow": "Why Choose Golden Academy?",
-    "title": "Invest in Your Child's Future",
-    "subtitle": "Discover Golden Football Academy",
-    "desc1": "At Golden Academy, we believe every child has a talent waiting to be discovered and developed. We help children learn the fundamentals of football and improve their skills, from their very first touch to mastering the game on the pitch.",
-    "desc2": "We provide specialized football training for children aged 3 to 12, taking into account each player's age and skill level while helping them improve their football abilities and build self-confidence.",
-    "desc3": "Our goal goes beyond teaching football. We also focus on developing teamwork, discipline, cooperation, and respect. At Golden Academy, we help your child enjoy the game, learn, and grow in a suitable training environment inside El Tayaran Club in New Cairo.",
-    "badge": "SKILLS • CHARACTER • TEAM SPIRIT",
-    "imageTitle": "We Teach Football. We Build Champions.",
-    "imageSubtitle": "A Journey of Skills and Confidence",
-    "featuresTitle": "What Makes Golden Different",
+    "eyebrow": "Who We Are | ELEVEN FOOTBALL ACADEMY",
+    "title": "Building Complete Players, Not Just Footballers",
+    "subtitle": "Developing Skills and Building Character at Every Age",
+    "desc1": "Eleven Football Academy specializes in developing and preparing young football players aged 5 to 15. We offer training programs tailored to each player's age group and technical level. Our goal is to enhance their abilities and build a solid football foundation that helps them progress with confidence.",
+    "desc2": "Our training program combines fundamental football skills, physical fitness, and motor coordination through two training sessions per week. We focus on technical training, practical application, and match simulations, while regularly monitoring and evaluating each player's performance.",
+    "desc3": "At Eleven, we believe that developing a player goes beyond technical ability. That's why we also focus on building sporting character, strengthening self-confidence, and teaching commitment, discipline, and respect for the team. Our goal is for every player to leave our academy with improved skills and a stronger personality.",
+    "badge": "Skill • Discipline • Continuous Development",
+    "imageTitle": "Your Development Journey Starts Here",
+    "imageSubtitle": "Structured Training... Continuous Support... Unlimited Ambition",
+    "featuresTitle": "What Makes the Eleven Program Special?",
     "features": {
       "coaches": {
-        "title": "Specialized Coaches",
-        "description": "Specialized coaching that helps children learn football fundamentals and develop their skills."
+        "title": "Qualified Coaches",
+        "description": "Structured training focused on teaching football fundamentals and developing players' technical and physical abilities."
       },
       "safety": {
-        "title": "A Suitable Training Environment",
-        "description": "Training inside El Tayaran Club in New Cairo, a recognized location for sports activities."
+        "title": "Individual Monitoring and Evaluation",
+        "description": "Regular evaluations to monitor each player's performance, identify strengths, and highlight areas that need improvement."
       },
       "training": {
-        "title": "Age-Based Training Groups",
-        "description": "Players are organized into training groups according to their ages and skill levels."
+        "title": "Physical Conditioning and Recovery",
+        "description": "A focus on physical readiness through monthly conditioning and recovery programs designed for players."
       },
       "development": {
-        "title": "Player Progress Tracking",
-        "description": "We focus on monitoring each player's development and identifying areas for improvement."
+        "title": "Player Character Development",
+        "description": "We work on developing self-confidence, commitment, discipline, cooperation, and teamwork."
       }
     }
   },
   "features": {
     "card1": {
-      "title": "Specialized Kids' Training",
-      "desc": "Teaching football skills through age-appropriate training"
+      "title": "Technical and Physical Development",
+      "desc": "A training program that combines fundamental football skills, physical fitness, and motor coordination."
     },
     "card2": {
-      "title": "Organized Training Groups",
-      "desc": "Players grouped according to age and skill level"
+      "title": "Continuous Evaluation and Monitoring",
+      "desc": "Regularly monitoring and evaluating each player's performance to identify strengths and areas that need further development."
     },
     "card3": {
-      "title": "Continuous Development",
-      "desc": "Monitoring every player's performance and progress"
+      "title": "A Complete Approach to Player Development",
+      "desc": "We focus on sports nutrition, physical conditioning, and recovery, alongside character development and discipline."
     }
   },
   "pricing": {
-    "title": "Membership Plans",
-    "desc": "Ask about the membership options that suit your child and start their journey of learning football and developing their skills at Golden Academy.",
-    "heading": "Start Your Child's Journey with Golden",
+    "title": "Choose the Start of Your Football Journey",
+    "desc": "Explore Eleven's training programs and contact us to learn more about membership fees and available schedules.",
+    "heading": "Start Your Development Journey with Eleven",
     "currency": "EGP",
     "button": "Ask About Membership",
-    "quote": "Every champion starts with one step. Book a free trial and begin your child's journey!",
-    "recommended": "Annual Membership",
+    "quote": "Development doesn't happen overnight. It starts with proper training and consistency.",
+    "recommended": "Start Your Development Journey",
     "cards": {
       "monthly": {
         "title": "Monthly Membership",
-        "duration": "Per Month",
-        "desc": "A membership that gives your child the opportunity to attend regular training sessions, learn football, and develop their skills.",
+        "duration": "Monthly",
+        "desc": "Discover the training program details and available schedules throughout the month.",
         "plan": "monthly"
       },
       "quarterly": {
-        "title": "Quarterly Membership",
+        "title": "3-Month Membership",
         "duration": "Every 3 Months",
-        "desc": "A training period that helps your child continue learning, improving, and gaining new skills.",
+        "desc": "A training period that encourages consistency and allows players to track their progress.",
         "plan": "quarterly"
       },
       "halfyear": {
         "title": "6-Month Membership",
         "duration": "Every 6 Months",
-        "desc": "An opportunity to stay consistent with training, improve football skills, and build confidence on the pitch.",
+        "desc": "Consistent training and an opportunity to monitor development over a longer period.",
         "plan": "halfyear"
       },
       "annual": {
         "title": "Annual Membership",
-        "duration": "Per Year",
-        "desc": "A long-term training journey that helps your child stay committed and continuously develop their football skills.",
+        "duration": "Yearly",
+        "desc": "A continuous training journey focused on developing skills and achieving a higher level of performance.",
         "plan": "annual"
       }
     }
   },
   "players": {
-    "eyebrow": "Golden Stars",
-    "title": "Meet the Stars of Golden Academy",
-    "subtitle": "We are proud of every player in the Golden family. Every child deserves the opportunity to learn, grow, and show their full potential on the pitch.",
-    "previous": "Previous Player",
-    "next": "Next Player",
+    "eyebrow": "Eleven Stars",
+    "title": "Our Stars, Each with Their Own Story",
+    "subtitle": "We are proud of every player and every milestone they achieve. Here, we share moments from our Eleven stars' training sessions, showcasing their hard work, dedication, and passion for improving their performance on the pitch.",
+    "previous": "Previous",
+    "next": "Next",
     "cards": {
       "player1": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Promising Talent",
+        "role": "A New Step Towards Excellence"
       },
       "player2": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Outstanding Star",
+        "role": "Developing Skills and Growing Ambition"
       },
       "player3": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Future Champion",
+        "role": "Determination in Training, Ambition on the Pitch"
       },
       "player4": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Future Star",
+        "role": "Confidence, Skill, and Continuous Progress"
       },
       "player5": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Ambitious Player",
+        "role": "Every Training Session Brings Them Closer to Their Goal"
       },
       "player6": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Rising Star",
+        "role": "Passion for the Game and a Desire to Improve"
       },
       "player7": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Exceptional Talent",
+        "role": "Steady Steps Towards a Better Performance"
       },
       "player8": {
-        "name": "Golden Star",
-        "role": "Player"
+        "name": "Future Champion",
+        "role": "Ambition, Dedication, and Excellence"
       }
     }
   },
   "programs": {
     "program1": {
-      "title": "Physical Fitness & Athletic Skills",
-      "desc": "We work on developing players' physical abilities through age- and level-appropriate exercises:",
-      "btn": "Register Your Child Now",
+      "title": "Physical and Technical Development",
+      "desc": "We start by building each player's physical and technical foundation through a one-hour training session that combines both aspects:",
+      "btn": "Start Your Journey with Us",
       "points": [
-        "Developing speed, agility, balance, and motor coordination.",
-        "Improving movement and body control during play.",
-        "Gradual training that considers each player's age and physical ability.",
-        "Developing flexibility and stamina through suitable activities for children.",
-        "Prioritizing player safety during all training sessions."
+        "Developing speed, agility, and balance.",
+        "Improving motor coordination and body control.",
+        "Developing fundamental ball skills.",
+        "Improving endurance and physical readiness.",
+        "Monthly physical conditioning and recovery sessions."
       ]
     },
     "program2": {
-      "title": "Technical & Football Skills Training",
-      "desc": "We help players learn the fundamentals of football and improve their skills:",
-      "btn": "Book a Free Trial",
+      "title": "Technical Training and Practical Application",
+      "desc": "The second training session focuses on developing technical skills and applying them in real-game situations and match simulations:",
+      "btn": "Ask About Joining",
       "points": [
-        "Learning ball control, receiving, and passing.",
-        "Developing passing and shooting skills.",
-        "Improving dribbling and movement with the ball.",
-        "Learning the fundamentals of teamwork and positioning on the pitch.",
-        "Gradually developing skills according to each player's age and level."
+        "Developing receiving, passing, and ball control.",
+        "Improving passing, shooting, and dribbling.",
+        "Training on movement and positioning on the pitch.",
+        "Small-sided games and match situations to apply learned skills.",
+        "Monitoring and evaluating player performance during training."
       ]
     },
     "program3": {
-      "title": "Character Development & Football Intelligence",
-      "desc": "Football is an opportunity to learn skills that go beyond the pitch:",
-      "btn": "Join the Golden Family",
+      "title": "Evaluation and Complete Development",
+      "desc": "We focus on developing every aspect of the player, not only their football skills, but also their physical readiness and sporting character:",
+      "btn": "Join Eleven",
       "points": [
-        "Building self-confidence and decision-making skills.",
-        "Encouraging commitment, discipline, and respect for instructions.",
-        "Learning cooperation and the spirit of teamwork.",
-        "Developing focus and football intelligence during play.",
-        "Building a positive character that enjoys learning and growth."
+        "Regular individual player evaluations.",
+        "Monitoring strengths and areas that need improvement.",
+        "Promoting proper nutrition for young athletes.",
+        "Developing self-confidence, commitment, and discipline.",
+        "Encouraging team spirit, cooperation, and teamwork."
       ]
     }
   },
   "stats": {
-    "title": "GOLDEN ACADEMY",
-    "heading": "A Journey of Learning and Development",
-    "description": "At Golden Academy, we focus on developing children's skills and helping them discover their abilities and build their character through football.",
-    "overview": "The Golden Experience",
-    "indicator": "Skills We Develop. Champions We Inspire.",
-    "footer": "Every step in training is the beginning of a new achievement.",
-    "coach": "Coaches",
-    "technical": "Technical Staff",
+    "title": "Eleven Academy 11",
+    "heading": "A Journey of Development. Our Goal Is Better Players.",
+    "description": "We work on developing technical and physical skills while monitoring each player's performance and building their sporting character in a structured training environment.",
+    "overview": "About the Academy",
+    "indicator": "Structured Training... Continuous Development",
+    "footer": "Every player has the opportunity to reach a better level.",
+    "coach": "Coach",
+    "technical": "Technical Staff Member",
     "trophies": "Championships",
-    "player": "Players",
-    "btn": "Join Golden Academy"
+    "player": "Player",
+    "btn": "Start Your Journey with Eleven"
   },
   "footer": {
-    "brand": "Golden Football Academy",
-    "country": "Arab Republic of Egypt",
-    "address": "Inside El Tayaran Club, New Cairo, Cairo",
-    "newsletter_title": "Stay Updated with Golden",
+    "brand": "Eleven Academy 11",
+    "country": "Alexandria – Egypt",
+    "address": "Alexandria, Egypt",
+    "newsletter_title": "Stay Updated with Eleven",
     "subscribe": "Subscribe",
     "privacy": "Privacy Policy",
     "payment_policy": "Payment Policy",
-    "rights": "All Rights Reserved © 2026",
-    "description": "We teach football and build champions. We help children learn the game, develop their skills, build confidence, and experience the spirit of teamwork.",
+    "rights": "© 2026 Eleven Academy 11 — All Rights Reserved | Powered by ROVELA Manager",
+    "description": "A specialized football academy dedicated to developing and preparing young players through training programs focused on technical skills, physical fitness, and character development.",
     "contact_title": "Contact Us",
-    "navigation_title": "Quick Links",
-    "newsletter_label": "STAY CONNECTED",
-    "newsletter_description": "Follow Golden Academy's news, training sessions, and latest activities.",
-    "newsletter_note": "Follow us to stay updated with Golden Academy.",
-    "social_title": "Follow Us"
+    "navigation_title": "Explore the Academy",
+    "newsletter_label": "Stay Informed",
+    "newsletter_description": "Follow our training sessions, activities, matches, and the latest news from Eleven.",
+    "newsletter_note": "Follow our journey and be part of our stars' development.",
+    "social_title": "Follow Our News"
   },
   "join": {
-    "trial_title": "Book Your Free Trial Session",
-    "join_title": "Join Golden Football Academy",
+    "trial_title": "Ready to Start Your Development Journey?",
+    "join_title": "Join Eleven Academy 11 💙",
     "name_placeholder": "Player Name",
     "age_placeholder": "Player Age",
-    "phone_placeholder": "Parent's Phone Number",
-    "send": "Submit Request",
-    "error_msg": "Please complete all required information",
-    "wa_request": "New Registration Request - Golden Academy",
+    "phone_placeholder": "Parent's Mobile Number",
+    "send": "Submit Registration Request",
+    "error_msg": "Please complete all required fields.",
+    "wa_request": "New Registration Request for Eleven Academy 11",
     "wa_name": "Player Name",
     "wa_age": "Age",
-    "wa_phone": "Parent's Phone",
+    "wa_phone": "Parent's Phone Number",
     "wa_plan": "Membership"
   },
   "allReport": {
-    "permissionError": "Failed to load permissions",
+    "permissionError": "Something went wrong while loading permissions.",
     "defaultPlayer": "Player",
-    "fetchError": "Failed to load reports",
-    "deleteConfirmTitle": "Are you sure?",
-    "deleteConfirmText": "This report will be permanently deleted.",
+    "fetchError": "We couldn't load the reports.",
+    "deleteConfirmTitle": "Are You Sure You Want to Delete This?",
+    "deleteConfirmText": "This report will be permanently deleted and cannot be recovered.",
     "delete": "Delete",
     "cancel": "Cancel",
-    "deleteSuccess": "Report deleted successfully",
-    "deleteError": "Failed to delete report",
+    "deleteSuccess": "Report deleted successfully.",
+    "deleteError": "Something went wrong while deleting the report.",
     "viewReport": "View Report",
     "filterTitle": "Filter Reports",
     "searchPlaceholder": "Search by player name or code",
@@ -331,7 +331,7 @@
   "ReportPage": {
     "playerInfoCard": {
       "loading": "Loading player information...",
-      "notFound": "Player not found",
+      "notFound": "Player not found.",
       "coach": "Coach",
       "ageCategory": "Age Group",
       "ageYears": "{{age}} years",
@@ -353,8 +353,8 @@
       }
     },
     "quickStatsCards": {
-      "performanceGrowth": "Performance Growth",
-      "noData": "No Data Available",
+      "performanceGrowth": "Performance Progress",
+      "noData": "No data available yet.",
       "latestEvaluation": "Latest Evaluation",
       "bestEvaluation": "Best Evaluation",
       "totalEvaluations": "Total Evaluations",
@@ -364,8 +364,8 @@
       "loading": "Loading statistics..."
     },
     "radarSkillsChart": {
-      "title": "Skills Performance",
-      "loading": "Loading data...",
+      "title": "Player Skills Overview",
+      "loading": "Loading skill data...",
       "skills": {
         "shooting": "Shooting",
         "dribbling": "Dribbling",
@@ -374,29 +374,29 @@
         "agility": "Agility",
         "technicalPerformance": "Technical Performance",
         "passing": "Passing",
-        "visionLongPassing": "Vision & Long Passing",
+        "visionLongPassing": "Vision and Long Passing",
         "stamina": "Stamina",
         "decisionMaking": "Decision Making",
         "teamwork": "Teamwork",
         "strength": "Strength",
         "focus": "Focus",
-        "commitmentDiscipline": "Commitment & Discipline",
-        "balanceCoordination": "Balance & Coordination",
-        "personalityLeadership": "Personality & Leadership"
+        "commitmentDiscipline": "Commitment and Discipline",
+        "balanceCoordination": "Balance and Coordination",
+        "personalityLeadership": "Personality and Leadership"
       },
       "overall": "Overall Rating",
       "rating": "Rating",
-      "skillsTitle": "Player Skills"
+      "skillsTitle": "Skills"
     },
     "performanceChart": {
-      "title": "Overall Performance Progress",
+      "title": "Evaluation Progress Journey",
       "loading": "Loading data...",
-      "noEvaluations": "No evaluations yet",
+      "noEvaluations": "No evaluations available for this player yet.",
       "evaluationScore": "Evaluation Score"
     },
     "comparePlayersCard": {
-      "title": "Player Comparison",
-      "loading": "Loading data...",
+      "title": "Performance Comparison",
+      "loading": "Loading comparison data...",
       "player": "Player",
       "academyAverage": "Academy Average",
       "bestEvaluation": "Best Evaluation",
@@ -404,72 +404,72 @@
     },
     "coachNotesCard": {
       "title": "Coach's Notes",
-      "loading": "Loading notes...",
-      "noNotes": "No coach notes available yet."
+      "loading": "Loading coach's notes...",
+      "noNotes": "No notes have been recorded for this player yet."
     },
     "evolutionPerformanceChart": {
-      "title": "Performance Evolution Over Months",
-      "loading": "Loading data...",
-      "noData": "No data available",
+      "title": "Month-by-Month Performance Progress",
+      "loading": "Loading progress data...",
+      "noData": "Not enough data available yet.",
       "technicalSkills": "Technical Skills",
       "physicalFitness": "Physical Fitness",
-      "intelligenceDiscipline": "Intelligence & Discipline"
+      "intelligenceDiscipline": "Intelligence and Discipline"
     },
     "overallRatingCard": {
-      "title": "Overall Rating",
+      "title": "Player's Overall Rating",
       "loading": "Loading rating...",
-      "outOf": "out of 100",
+      "outOf": "Out of 100",
       "levels": {
         "excellent": "Excellent ⭐",
         "veryGood": "Very Good 🔥",
         "good": "Good 👍",
-        "weak": "Weak ⚠️"
+        "weak": "Needs More Work 💪"
       }
     },
     "skillsOverview": {
-      "loading": "Loading skills...",
-      "title": "Detailed Player Performance Report",
-      "subtitle": "Analysis of Golden Academy player's skills and progress",
+      "loading": "Loading skill details...",
+      "title": "Player Performance Details",
+      "subtitle": "Every skill matters. Here, we highlight what the player excels at and what needs further development.",
       "showLess": "Show Less",
       "showAll": "Show All {{count}} Skills",
       "strengths": "Strengths",
-      "needsImprovement": "Needs Improvement",
-      "skillsSummary": "Skills Summary",
+      "needsImprovement": "Areas for Improvement",
+      "skillsSummary": "Skills Performance Summary",
       "categories": {
         "technical": "Technical Skills",
         "fitness": "Physical Fitness",
-        "mental": "Intelligence & Discipline"
+        "mental": "Intelligence and Discipline"
       },
       "levels": {
         "excellent": "Excellent",
         "veryGood": "Very Good",
         "good": "Good",
         "acceptable": "Acceptable",
-        "weak": "Weak"
+        "weak": "Needs Improvement"
       },
       "skills": {
-        "ballControl": "Ball Control",
+        "ballControl": "Ball Control and First Touch",
         "passing": "Passing",
         "shooting": "Shooting",
         "dribbling": "Dribbling",
-        "visionLongPassing": "Vision & Long Passing",
+        "visionLongPassing": "Vision and Long Passing",
         "technicalPerformance": "Technical Performance",
         "strength": "Strength",
         "stamina": "Stamina",
         "speed": "Speed",
         "agility": "Agility",
-        "balanceCoordination": "Balance & Coordination",
-        "coordinatedMotorPerformance": "Coordinated Motor Performance",
+        "balanceCoordination": "Balance and Coordination",
+        "coordinatedMotorPerformance": "Motor Coordination",
         "teamwork": "Teamwork",
         "decisionMaking": "Decision Making",
         "focus": "Focus",
         "footballIntelligence": "Football Intelligence",
-        "commitmentDiscipline": "Commitment & Discipline",
-        "personalityLeadership": "Personality & Leadership"
+        "commitmentDiscipline": "Commitment and Discipline",
+        "personalityLeadership": "Personality and Leadership"
       }
     },
     "evaluationsTable": {
-      "loading": "Loading evaluations...",
+      "loading": "Loading evaluation history...",
       "title": "Player Evaluation History",
       "columns": {
         "date": "Date",
@@ -477,25 +477,25 @@
         "overallRating": "Overall Rating",
         "technicalSkills": "Technical Skills",
         "physicalFitness": "Physical Fitness",
-        "intelligenceDiscipline": "Intelligence & Discipline",
+        "intelligenceDiscipline": "Intelligence and Discipline",
         "viewReport": "View Report"
       },
       "viewReport": "View Report",
-      "noEvaluations": "No evaluations available yet",
-      "tipLabel": "Tip: ",
-      "tip": "Keep training consistently, continue building on strengths, and work on improving the skills that need more practice."
+      "noEvaluations": "No evaluations available for this player yet.",
+      "tipLabel": "A Tip from Eleven: ",
+      "tip": "Every player develops in their own way and at their own pace. What matters most is staying consistent with training, building on strengths, and working on skills that need improvement. A small step every day can make a big difference!"
     }
   },
   "report": {
     "actions": {
       "home": "Home",
-      "whatsapp": "Share via WhatsApp",
-      "share": "Share",
+      "whatsapp": "Send Report via WhatsApp",
+      "share": "Share Report",
       "copyLink": "Copy Link",
-      "shareTitle": "Golden Player Report",
-      "shareText": "View the player's performance report and progress at Golden Academy",
-      "shareWhatsappTitle": "Golden Player Report",
-      "linkCopied": "Link copied successfully",
+      "shareTitle": "Eleven Player Report",
+      "shareText": "Track the player's performance and follow their progress with Eleven Academy 11.",
+      "shareWhatsappTitle": "Eleven Player Report",
+      "linkCopied": "Link copied successfully!",
       "darkMode": "Dark Mode",
       "lightMode": "Light Mode",
       "switchToEnglish": "Switch to English",

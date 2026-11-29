@@ -96,8 +96,8 @@ export default function Footer() {
                     <span className="footer-contact-icon">
                       <FontAwesomeIcon icon={faPhone} />
                     </span>
-                    <a href="tel:+201060442491" style={{ textDecoration: "none", color: "inherit",}}>
-                      01060442491
+                    <a href="tel:+201010597840" style={{ textDecoration: "none", color: "inherit",}}>
+                      01010597840
                     </a>
                   </div>
                 </div>

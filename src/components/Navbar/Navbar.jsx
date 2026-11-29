@@ -4,6 +4,7 @@ import { Container, Nav, Navbar } from "react-bootstrap";
 import { useTranslation } from "react-i18next";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
+  faGlobe,
   faMoon,
   faSun,
 } from "@fortawesome/free-solid-svg-icons";
@@ -12,7 +13,8 @@ import "./Navbar.css";
 const THEME_KEY = "academy-site-theme";
 
 const NavBar = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isArabic = i18n.language.startsWith("ar");
 
   const [theme, setTheme] = useState(() => {
     try {
@@ -25,9 +27,9 @@ const NavBar = () => {
   const [expanded, setExpanded] = useState(false);
 
   useEffect(() => {
-    document.documentElement.dir = "rtl";
-    document.documentElement.lang = "ar";
-  }, []);
+    document.documentElement.dir = isArabic ? "rtl" : "ltr";
+    document.documentElement.lang = isArabic ? "ar" : "en";
+  }, [isArabic]);
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
@@ -38,6 +40,11 @@ const NavBar = () => {
       // Theme still works for the current session.
     }
   }, [theme]);
+
+  const toggleLanguage = () => {
+    i18n.changeLanguage(isArabic ? "en" : "ar");
+    setExpanded(false);
+  };
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
@@ -69,7 +76,8 @@ const NavBar = () => {
           onClick={closeMenu}
         >
           <span className="brand-mark">
-            <img src="/assets/img/732091960_1350033917221483_3251217846152677400_n.jpg" alt="أكاديمية جولدن" />
+            {/* {t("navbar.brand")?.charAt(0)} */}
+            <img src="\assets\img\732091960_1350033917221483_3251217846152677400_n.jpg" alt="icon" />
           </span>
           <span className="brand-name">{t("navbar.brand")}</span>
         </Navbar.Brand>
@@ -81,17 +89,17 @@ const NavBar = () => {
             onClick={toggleTheme}
             aria-label={
               theme === "light"
-                ? "تفعيل الوضع الليلي"
-                : "تفعيل الوضع النهاري"
+                ? "Switch to dark mode"
+                : "Switch to light mode"
             }
-            title={theme === "light" ? "الوضع الليلي" : "الوضع النهاري"}
+            title={theme === "light" ? "Dark Mode" : "Light Mode"}
           >
             <FontAwesomeIcon icon={theme === "light" ? faMoon : faSun} />
           </button>
 
           <Navbar.Toggle
             aria-controls="academy-navbar-collapse"
-            aria-label="فتح القائمة"
+            aria-label="Toggle navigation"
           />
         </div>
 
@@ -104,10 +112,7 @@ const NavBar = () => {
                 to={link.to}
                 onClick={closeMenu}
                 scroll={(el) =>
-                  el.scrollIntoView({
-                    behavior: "smooth",
-                    block: "start",
-                  })
+                  el.scrollIntoView({ behavior: "smooth", block: "start" })
                 }
               >
                 {link.label}
@@ -121,14 +126,24 @@ const NavBar = () => {
                 onClick={toggleTheme}
                 aria-label={
                   theme === "light"
-                    ? "تفعيل الوضع الليلي"
-                    : "تفعيل الوضع النهاري"
+                    ? "Switch to dark mode"
+                    : "Switch to light mode"
                 }
-                title={theme === "light" ? "الوضع الليلي" : "الوضع النهاري"}
+                title={theme === "light" ? "Dark Mode" : "Light Mode"}
               >
                 <FontAwesomeIcon
                   icon={theme === "light" ? faMoon : faSun}
                 />
+              </button>
+
+              <button
+                type="button"
+                className="lang-toggle"
+                onClick={toggleLanguage}
+                aria-label={isArabic ? "Switch to English" : "Switch to Arabic"}
+              >
+                <FontAwesomeIcon icon={faGlobe} />
+                <span>{isArabic ? "EN" : "AR"}</span>
               </button>
             </div>
           </Nav>
