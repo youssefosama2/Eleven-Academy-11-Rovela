@@ -6,6 +6,7 @@ import {
   faHouse,
   faShareNodes,
   faCopy,
+  faGlobe,
   faMoon,
   faSun,
 } from "@fortawesome/free-solid-svg-icons";
@@ -17,7 +18,8 @@ const THEME_KEY = "academy-site-theme";
 
 const ReportActions = () => {
   const navigate = useNavigate();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isArabic = i18n.language.startsWith("ar");
 
   const [theme, setTheme] = useState(() => {
     try {
@@ -27,11 +29,11 @@ const ReportActions = () => {
     }
   });
 
-  // تثبيت اتجاه ولغة الصفحة بالعربية
+  // تطبيق اتجاه ولغة الصفحة
   useEffect(() => {
-    document.documentElement.dir = "rtl";
-    document.documentElement.lang = "ar";
-  }, []);
+    document.documentElement.dir = isArabic ? "rtl" : "ltr";
+    document.documentElement.lang = isArabic ? "ar" : "en";
+  }, [isArabic]);
 
   // تطبيق وحفظ الثيم
   useEffect(() => {
@@ -46,6 +48,10 @@ const ReportActions = () => {
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
+  };
+
+  const toggleLanguage = () => {
+    i18n.changeLanguage(isArabic ? "en" : "ar");
   };
 
   const showSuccessAlert = () => {
@@ -74,9 +80,7 @@ const ReportActions = () => {
       await navigator.clipboard.writeText(url);
       showSuccessAlert();
     } catch (err) {
-      if (err.name !== "AbortError") {
-        console.error("Share failed:", err);
-      }
+      console.error("Share failed:", err);
     }
   };
 
@@ -155,6 +159,20 @@ const ReportActions = () => {
         }
       >
         <FontAwesomeIcon icon={theme === "light" ? faMoon : faSun} />
+      </button>
+
+      {/* Language Toggle */}
+      <button
+        type="button"
+        className="action-btn lang-action-btn"
+        onClick={toggleLanguage}
+        aria-label={
+          isArabic
+            ? t("report.actions.switchToEnglish")
+            : t("report.actions.switchToArabic")
+        }
+      >
+        <span>{isArabic ? "EN" : "AR"}</span>
       </button>
     </div>
   );
