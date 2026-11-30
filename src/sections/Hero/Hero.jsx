@@ -845,7 +845,7 @@ export default function HeroSection() {
         </div>
 
         {/* Statistics */}
-        <div className="hero-stats">
+        {/* <div className="hero-stats">
           <StatItem
             value={players}
             label={t("hero.players")}
@@ -862,7 +862,7 @@ export default function HeroSection() {
             label={t("hero.championships")}
             plus
           />
-        </div>
+        </div> */}
       </div>
     </section>
   );
