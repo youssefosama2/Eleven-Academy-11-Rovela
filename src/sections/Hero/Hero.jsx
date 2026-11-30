@@ -833,14 +833,14 @@ export default function HeroSection() {
               <span>03</span>
             </div>
 
-            <div className="hero-championship-card">
+            {/* <div className="hero-championship-card">
               <div className="championship-icon">🏆</div>
 
               <div>
                 <strong>{championships}+</strong>
                 <span>{t("hero.championships")}</span>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
 
