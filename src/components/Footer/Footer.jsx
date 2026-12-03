@@ -30,7 +30,7 @@ export default function Footer() {
     { label: t("navbar.pricing"), href: "#pricing" },
     { label: t("navbar.stars"), href: "#player" },
     { label: t("navbar.programs"), href: "#programs" },
-    { label: t("navbar.join"), href: "#joinUs" },
+    // { label: t("navbar.join"), href: "#joinUs" },
   ];
 
   const socialLinks = [

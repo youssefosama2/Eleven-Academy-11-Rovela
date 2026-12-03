@@ -57,7 +57,7 @@ const NavBar = () => {
     { to: "/#pricing", label: t("navbar.pricing") },
     { to: "/#player", label: t("navbar.stars") },
     { to: "/#programs", label: t("navbar.programs") },
-    { to: "/#joinUs", label: t("navbar.join") },
+    // { to: "/#joinUs", label: t("navbar.join") },
   ];
 
   return (

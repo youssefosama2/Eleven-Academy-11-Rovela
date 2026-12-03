@@ -19,7 +19,7 @@ const Home = () => {
     <Pricing />
     <Player />
     <Programs />
-    <State />
+    {/* <State /> */}
     <Footer />
     </>
   )
