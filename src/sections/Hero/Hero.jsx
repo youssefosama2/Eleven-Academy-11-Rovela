@@ -459,7 +459,7 @@ export default function HeroSection() {
             return;
           }
 
-          const minDate = getDateYearsAgo(16);
+          const minDate = getDateYearsAgo(19);
           const maxDate = getDateYearsAgo(4);
 
           const minYear = Number(minDate.slice(0, 4));
@@ -592,7 +592,7 @@ export default function HeroSection() {
             );
           }
 
-          const minDate = getDateYearsAgo(16);
+          const minDate = getDateYearsAgo(19);
           const maxDate = getDateYearsAgo(4);
 
           if (birthDate < minDate || birthDate > maxDate) {
