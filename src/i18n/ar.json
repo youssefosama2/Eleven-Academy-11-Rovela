@@ -63,7 +63,9 @@
         "leftWinger": "جناح أيسر (LW/LM)",
         "secondStriker": "مهاجم متأخر (SS)",
         "striker": "رأس حربة (ST)"
-      }
+      },
+      "parentEmail": "البريد الإلكتروني لولي الأمر",
+      "invalidEmail": "من فضلك أدخل بريدًا إلكترونيًا صحيحًا"
     },
     "search": {
       "title": "تابع تطور لاعبك مع Eleven",

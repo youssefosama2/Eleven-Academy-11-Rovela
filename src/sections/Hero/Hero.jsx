@@ -166,6 +166,15 @@ const createRegistrationFormTemplate = (t, isArabic) => {
           placeholder="${escapeHtml(t("hero.registration.phone"))} *"
         />
 
+        <input
+          id="parent-email"
+          type="email"
+          inputmode="email"
+          autocomplete="email"
+          maxlength="254"
+          placeholder="${escapeHtml(t("hero.registration.parentEmail"))} *"
+        />
+
         <textarea
           id="medical-notes"
           placeholder="${escapeHtml(t("hero.registration.medicalNotes"))}"
@@ -238,6 +247,10 @@ const isValidDate = (value) => {
     date.getUTCMonth() === month - 1 &&
     date.getUTCDate() === day
   );
+};
+
+const isValidEmail = (email) => {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 };
 
 const normalizePhone = (phoneValue, parentPhone) => {
@@ -350,7 +363,6 @@ export default function HeroSection() {
     let previewUrl = null;
 
     try {
-      // جلب الفرع المتاح للأكاديمية
       const { data: branches, error: branchesError } =
         await supabase.rpc("get_public_registration_branches", {
           p_academy_id: ACADEMY_ID,
@@ -380,7 +392,6 @@ export default function HeroSection() {
         return;
       }
 
-      // استخدام الفرع الوحيد تلقائيًا دون إظهار اختيار للمستخدم
       const selectedBranch = availableBranches[0];
       const branchId = selectedBranch.id;
 
@@ -465,7 +476,6 @@ export default function HeroSection() {
           const minYear = Number(minDate.slice(0, 4));
           const maxYear = Number(maxDate.slice(0, 4));
 
-          // إضافة السنوات المسموح بها
           for (let year = maxYear; year >= minYear; year--) {
             const option = document.createElement("option");
 
@@ -475,7 +485,6 @@ export default function HeroSection() {
             birthYear.appendChild(option);
           }
 
-          // تحديث الأيام طبقًا للشهر والسنة وحدود العمر
           const updateBirthDays = () => {
             const selectedYear = Number(birthYear.value);
             const selectedMonth = Number(birthMonth.value);
@@ -504,7 +513,6 @@ export default function HeroSection() {
                 `${String(selectedMonth).padStart(2, "0")}-` +
                 `${String(day).padStart(2, "0")}`;
 
-              // عدم عرض الأيام خارج العمر المسموح
               if (formattedDate < minDate || formattedDate > maxDate) {
                 continue;
               }
@@ -559,6 +567,11 @@ export default function HeroSection() {
 
           const phone = normalizePhone(phoneValue, "+20");
 
+          const parentEmail = document
+            .getElementById("parent-email")
+            ?.value.trim()
+            .toLowerCase();
+
           const medicalNotes = document
             .getElementById("medical-notes")
             ?.value.trim();
@@ -579,10 +592,17 @@ export default function HeroSection() {
             !playerName ||
             !birthDate ||
             !position ||
-            !phoneValue
+            !phoneValue ||
+            !parentEmail
           ) {
             return Swal.showValidationMessage(
               registrationText("completeFields")
+            );
+          }
+
+          if (!isValidEmail(parentEmail)) {
+            return Swal.showValidationMessage(
+              registrationText("invalidEmail")
             );
           }
 
@@ -619,6 +639,7 @@ export default function HeroSection() {
             position,
             branchId,
             phone,
+            parentEmail,
             medicalNotes,
           };
         },
@@ -673,6 +694,7 @@ export default function HeroSection() {
               position: result.value.position,
               branch_id: result.value.branchId,
               parent_phone: result.value.phone,
+              parent_email: result.value.parentEmail,
               medical_notes: result.value.medicalNotes || null,
               player_image: imageUrl,
               status: "pending",
@@ -749,7 +771,6 @@ export default function HeroSection() {
       <div className="hero-container">
         <div className="hero-main">
 
-          {/* Content */}
           <div className="hero-content">
             <div className="hero-badge">
               <span>{t("hero.badge")}</span>
@@ -777,7 +798,6 @@ export default function HeroSection() {
               </button>
             </div>
 
-            {/* Player Search */}
             <div className="player-search-box">
               <div className="search-heading">
                 <div className="search-icon">
@@ -816,7 +836,6 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Visual */}
           <div className="hero-visual">
             <div className="hero-image">
               <div className="hero-image-overlay"></div>
@@ -832,37 +851,8 @@ export default function HeroSection() {
               <span className="number-line"></span>
               <span>03</span>
             </div>
-
-            {/* <div className="hero-championship-card">
-              <div className="championship-icon">🏆</div>
-
-              <div>
-                <strong>{championships}+</strong>
-                <span>{t("hero.championships")}</span>
-              </div>
-            </div> */}
           </div>
         </div>
-
-        {/* Statistics */}
-        {/* <div className="hero-stats">
-          <StatItem
-            value={players}
-            label={t("hero.players")}
-            plus
-          />
-
-          <StatItem
-            value={coaches}
-            label={t("hero.coaches")}
-          />
-
-          <StatItem
-            value={championships}
-            label={t("hero.championships")}
-            plus
-          />
-        </div> */}
       </div>
     </section>
   );

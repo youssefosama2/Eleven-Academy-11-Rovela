@@ -63,7 +63,9 @@
         "leftWinger": "Left Winger (LW/LM)",
         "secondStriker": "Second Striker (SS)",
         "striker": "Striker (ST)"
-      }
+      },
+      "parentEmail": "Parent Email Address",
+      "invalidEmail": "Please enter a valid email address"
     },
     "search": {
       "title": "Track Your Player's Progress with Eleven",
